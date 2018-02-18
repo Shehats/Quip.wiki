@@ -1,2 +1,1 @@
-Quip
-A social media website.
+Quip is a social media website.
