@@ -1,0 +1,26 @@
+### Account:
+id: number;
+username: string;
+fname: string;
+lname: string;
+profilePic: any;
+
+### Post:
+id: number;
+media: string;
+description: string;
+likes: number;
+dislikes: number;
+
+### Comment:
+id: number;
+parentId: number;
+description: string;
+likes: number;
+dislikes: number;
+
+### Profile:
+account: Account;
+posts: Post[];
+friends: Accounts[];
+recomendedFriends: Accounts[];
