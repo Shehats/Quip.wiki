@@ -5,4 +5,5 @@ Spring by default has implemented repositories (Crud and jpa) in our porject we 
 > public interface AccountRepository extends JpaRepository<Account, Long> {
 > }
 
-We are also using sterotypes to mark our repositories.
+We are also using stereotypes to mark our repositories.
+> @Repository
